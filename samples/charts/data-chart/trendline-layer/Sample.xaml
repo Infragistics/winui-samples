@@ -55,13 +55,14 @@
                   Title="EU Energy"
                   XAxis="{Binding ElementName=xAxis}"
                   YAxis="{Binding ElementName=yAxis}"
-                  MarkerType="Circle"
+                  MarkerType="Circle"                 
                   ItemsSource="{Binding CountryRenewableElectricity}"
                   ValueMemberPath="Europe"
                   ShowDefaultTooltip="true">
                   </igCharts:LineSeries>
                   <igCharts:TrendLineLayer
                   x:Name="trendLine1"
+                   
                   Title="Logarithmic Trend"
                   UseIndex="true"
                   TrendLineType="LogarithmicFit"
@@ -71,9 +72,10 @@
                   </igCharts:TrendLineLayer>
                   <igCharts:TrendLineLayer
                   x:Name="trendLine2"
+                     
                   Title="Cubic Trend"
                   UseIndex="true"
-                  TrendLineType="CubicFit"
+                  TrendLineType="LinearFit"
                   TrendLinePeriod="10"
                   UseLegend="true"
                   LegendItemBadgeMode="MatchSeries">

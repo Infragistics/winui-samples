@@ -14,7 +14,7 @@ public sealed partial class Sample : UserControl, INotifyPropertyChanged
         this.InitializeComponent();
 
         DataContext = this;
-
+       
         this.Loaded += (s, e) => {
 
         };

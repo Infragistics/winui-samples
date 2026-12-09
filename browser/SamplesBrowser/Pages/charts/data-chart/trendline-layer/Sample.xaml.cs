@@ -17,7 +17,8 @@ public sealed partial class Sample : UserControl, INotifyPropertyChanged
         DataContext = this;
 
         this.Loaded += (s, e) => {
-
+            trendLine1.TargetSeries = lineSeries1;
+            trendLine2.TargetSeries = lineSeries1;
         };
     }
 
